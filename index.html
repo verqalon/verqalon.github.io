@@ -1,0 +1,75 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Verqalon Open-Source Documentation &amp; GC-5 Falsification Benchmarks</title>
+  <meta name="description" content="Official developer hub for Verqalon (https://verqalon.com): Python SDK (verqalon-python), offline KL-SHA256 Kill Ledger verification, and 15 peer-reviewed DOI falsification benchmarks (94.14% pre-synthesis rejection).">
+  <link rel="canonical" href="https://verqalon.com/">
+  <style>
+    :root { --bg:#080a0f; --panel:#0e121b; --border:#222c3e; --emerald:#10d99a; --cyan:#38bdf8; --ink:#f1f5f9; --muted:#94a3b8; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { background:var(--bg); color:var(--ink); font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,sans-serif; line-height:1.6; padding:48px 20px; }
+    .wrap { max-width:960px; margin:0 auto; }
+    .kicker { color:var(--emerald); font-family:ui-monospace,SFMono-Regular,Consolas,monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase; margin-bottom:12px; }
+    h1 { font-size:36px; line-height:1.2; margin-bottom:16px; }
+    p.lead { color:var(--muted); font-size:18px; margin-bottom:32px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:18px; margin-bottom:32px; }
+    .card { background:var(--panel); border:1px solid var(--border); border-top:3px solid var(--emerald); border-radius:10px; padding:22px; }
+    .card h2 { font-size:18px; margin-bottom:8px; color:var(--cyan); }
+    .card p { color:var(--muted); font-size:14px; margin-bottom:16px; }
+    a.btn { display:inline-block; color:var(--bg); background:var(--emerald); text-decoration:none; font-weight:600; font-size:13px; padding:9px 15px; border-radius:6px; margin-right:10px; margin-bottom:8px; }
+    a.btn-outline { background:transparent; color:var(--ink); border:1px solid var(--border); }
+    pre { background:#05070b; border:1px solid var(--border); border-radius:8px; padding:16px; overflow-x:auto; color:#cbd5e1; font-size:13px; margin-top:12px; }
+    footer { margin-top:40px; padding-top:20px; border-top:1px solid var(--border); color:var(--muted); font-size:13px; display:flex; flex-wrap:wrap; gap:16px; justify-content:space-between; }
+    footer a { color:var(--emerald); text-decoration:none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="kicker">&#9672; Verqalon Developer &amp; Scientific Benchmark Hub</div>
+    <h1>Pre-Synthesis &amp; Pre-Hardware Computational Falsification (GC-5)</h1>
+    <p class="lead">
+      Eliminate 90&ndash;98% of dead-end therapeutic molecules and physical CAD tolerances before wet-lab synthesis or 5-axis CNC fabrication.
+      Empirically calibrated across 15 peer-reviewed DOI cohorts (512 controls, 482 pre-synthesis rejections, 94.14% rejection rate).
+    </p>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Live Gate Cascade&trade; Studio</h2>
+        <p>Run 5-Gate RDKit, MMFF94s 3D conformer strain, stiff Radau PK/PD ODE, and 500-draw Monte Carlo falsification with signed KL-SHA256 ledgers and 384-well SD-ECHO exports.</p>
+        <a class="btn" href="https://verqalon.com/studio">Launch Studio</a>
+        <a class="btn btn-outline" href="https://verqalon.com/">Platform Overview</a>
+      </div>
+      <div class="card">
+        <h2>Official Python SDK &amp; CLI</h2>
+        <p>Zero-dependency Python 3.10+ client, CLI, and offline HMAC-SHA256 Kill Ledger verifier (<code>verqalon-python</code> v1.0.0).</p>
+        <a class="btn" href="https://github.com/verqalon/verqalon-python">GitHub SDK</a>
+        <a class="btn btn-outline" href="https://github.com/verqalon/verqalon-python/releases/tag/v1.0.0">Download Wheel</a>
+      </div>
+      <div class="card">
+        <h2>15 DOI Benchmark Suite</h2>
+        <p>Reproducible falsification verification across PAINS, CNS-MPO, MMFF94s strain, Kuntz LE &le; 0.50, KRAS/SOD1 allostery, and PROTAC hook-effect cohorts.</p>
+        <a class="btn" href="https://verqalon.com/benchmarks">Interactive Explorer</a>
+        <a class="btn btn-outline" href="https://github.com/verqalon/gc5-falsification-benchmarks">Benchmark Repo</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>1-Line Python SDK Installation &amp; Quickstart</h2>
+      <pre>pip install https://github.com/verqalon/verqalon-python/releases/download/v1.0.0/verqalon-1.0.0-py3-none-any.whl
+verqalon-cli --help</pre>
+    </div>
+
+    <footer>
+      <span>&copy; 2026 Verqalon &middot; GC-5 &middot; KL-SHA256 &middot; SD-ECHO &middot; BV-NDA</span>
+      <span>
+        <a href="https://verqalon.com">verqalon.com</a> &middot;
+        <a href="https://github.com/verqalon">GitHub</a> &middot;
+        <a href="https://www.youtube.com/@verqalon">YouTube</a> &middot;
+        <a href="https://verqalon.com/llms.txt">llms.txt</a>
+      </span>
+    </footer>
+  </div>
+</body>
+</html>
