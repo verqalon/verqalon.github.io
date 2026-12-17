@@ -48,25 +48,36 @@
         <a class="btn btn-outline" href="https://github.com/verqalon/verqalon-python/releases/tag/v1.0.0">Download Wheel</a>
       </div>
       <div class="card">
-        <h2>15 DOI Benchmark Suite</h2>
-        <p>Reproducible falsification verification across PAINS, CNS-MPO, MMFF94s strain, Kuntz LE &le; 0.50, KRAS/SOD1 allostery, and PROTAC hook-effect cohorts.</p>
-        <a class="btn" href="https://verqalon.com/benchmarks">Interactive Explorer</a>
-        <a class="btn btn-outline" href="https://github.com/verqalon/gc5-falsification-benchmarks">Benchmark Repo</a>
+        <h2>15 DOI Benchmarks &amp; Whitepaper</h2>
+        <p>Permanent Zenodo DOI technical whitepaper (v1.1.0, CC-BY-4.0), Apache Parquet splits, and 12 deterministic RDKit + MMFF94s + SciPy Radau controls (94.14% pre-wet-lab kill rate).</p>
+        <a class="btn" href="https://doi.org/10.5281/zenodo.25309148">Zenodo DOI</a>
+        <a class="btn btn-outline" href="https://huggingface.co/datasets/Verqalon/gc5-falsification-benchmarks">HF Dataset</a>
+        <a class="btn btn-outline" href="https://github.com/verqalon/gc5-falsification-benchmarks">GitHub Repo</a>
       </div>
     </div>
 
     <div class="card">
-      <h2>1-Line Python SDK Installation &amp; Quickstart</h2>
-      <pre>pip install https://github.com/verqalon/verqalon-python/releases/download/v1.0.0/verqalon-1.0.0-py3-none-any.whl
-verqalon-cli --help</pre>
+      <h2>Reproducible Offline Verification &amp; Python SDK</h2>
+      <pre>pip install rdkit scipy numpy
+git clone https://github.com/verqalon/gc5-falsification-benchmarks.git
+python gc5-falsification-benchmarks/scripts/reproduce_gc5_controls.py
+
+# Official Verqalon Python SDK &amp; CLI (v1.0.0)
+pip install https://github.com/verqalon/verqalon-python/releases/download/v1.0.0/verqalon-1.0.0-py3-none-any.whl</pre>
     </div>
 
     <footer>
-      <span>&copy; 2026 Verqalon &middot; GC-5 &middot; KL-SHA256 &middot; SD-ECHO &middot; BV-NDA</span>
+      <span>&copy; 2026 Verqalon &middot; Operated from The Netherlands (EU) &middot; GC-5 &middot; KL-SHA256 &middot; SD-ECHO &middot; BV-NDA</span>
       <span>
         <a href="https://verqalon.com">verqalon.com</a> &middot;
+        <a href="https://doi.org/10.5281/zenodo.25309148">Zenodo DOI</a> &middot;
+        <a href="https://huggingface.co/datasets/Verqalon/gc5-falsification-benchmarks">Hugging Face</a> &middot;
         <a href="https://github.com/verqalon">GitHub</a> &middot;
         <a href="https://www.youtube.com/@verqalon">YouTube</a> &middot;
+        <a href="https://x.com/verqalon">X</a> &middot;
+        <a href="https://verqalon.com/terms">Terms</a> &middot;
+        <a href="https://verqalon.com/privacy">Privacy</a> &middot;
+        <a href="https://verqalon.com/security">Security</a> &middot;
         <a href="https://verqalon.com/llms.txt">llms.txt</a>
       </span>
     </footer>
