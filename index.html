@@ -28,7 +28,7 @@
 <body>
   <div class="wrap">
     <div class="kicker">&#9672; Verqalon Developer &amp; Scientific Benchmark Hub</div>
-    <h1>Pre-Synthesis &amp; Pre-Hardware Computational Falsification (GC-5)</h1>
+    <h1>Pre-Synthesis &amp; Pre-Hardware Computational Falsification (GC-5 &amp; GC-5H)</h1>
     <p class="lead">
       Eliminate 90&ndash;98% of dead-end therapeutic molecules and physical CAD tolerances before wet-lab synthesis or 5-axis CNC fabrication.
       Empirically calibrated across 15 peer-reviewed DOI cohorts (512 controls, 482 pre-synthesis rejections, 94.14% rejection rate).
@@ -36,16 +36,16 @@
 
     <div class="grid">
       <div class="card">
-        <h2>Live Gate Cascade&trade; Studio</h2>
-        <p>Run 5-Gate RDKit, MMFF94s 3D conformer strain, stiff Radau PK/PD ODE, and 500-draw Monte Carlo falsification with signed KL-SHA256 ledgers and 384-well SD-ECHO exports.</p>
+        <h2>Live Gate Cascade&trade; Studio (GC-5 &amp; GC-5H)</h2>
+        <p>Run 5-Gate Molecular (RDKit, MMFF94s 3D strain, stiff Radau PK/PD ODE &rarr; 384-well SD-ECHO) AND 5-Gate Pre-Hardware CNC/Cryo (DFM, CTE drift, Von Mises/buckling, Radau shock ODE &rarr; SD-CNC CMM/CalculiX/STEP) with signed KL-SHA256 ledgers.</p>
         <a class="btn" href="https://verqalon.com/studio">Launch Studio</a>
-        <a class="btn btn-outline" href="https://verqalon.com/">Platform Overview</a>
+        <a class="btn btn-outline" href="https://verqalon.com/benchmarks">Web Crypto Verifier</a>
       </div>
       <div class="card">
-        <h2>Official Python SDK &amp; CLI</h2>
-        <p>Zero-dependency Python 3.10+ client, CLI, and offline HMAC-SHA256 Kill Ledger verifier (<code>verqalon-python</code> v1.0.0).</p>
+        <h2>Official Python SDK &amp; CLI (v1.1.0)</h2>
+        <p>Zero-dependency Python 3.10+ client &amp; CLI covering <code>GC-5</code>, batch molecular screening (up to 25 SMILES), <code>GC-5H</code> pre-hardware falsification, and offline <code>KL-SHA256</code> verification.</p>
         <a class="btn" href="https://github.com/verqalon/verqalon-python">GitHub SDK</a>
-        <a class="btn btn-outline" href="https://github.com/verqalon/verqalon-python/releases/tag/v1.0.0">Download Wheel</a>
+        <a class="btn btn-outline" href="https://github.com/verqalon/verqalon-python/tree/v1.1.0">Tag v1.1.0</a>
       </div>
       <div class="card">
         <h2>15 DOI Benchmarks &amp; Whitepaper</h2>
@@ -62,12 +62,14 @@
 git clone https://github.com/verqalon/gc5-falsification-benchmarks.git
 python gc5-falsification-benchmarks/scripts/reproduce_gc5_controls.py
 
-# Official Verqalon Python SDK &amp; CLI (v1.0.0)
-pip install https://github.com/verqalon/verqalon-python/releases/download/v1.0.0/verqalon-1.0.0-py3-none-any.whl</pre>
+# Official Verqalon Python SDK &amp; CLI (v1.1.0 — GC-5 + GC-5H + Batch API)
+pip install "git+https://github.com/verqalon/verqalon-python.git@v1.1.0"
+verqalon health
+verqalon falsify-hardware --name VQ-HW-CRYO-01 --material invar_36 --substrate fused_silica --dt 296</pre>
     </div>
 
     <footer>
-      <span>&copy; 2026 Verqalon &middot; Operated from The Netherlands (EU) &middot; GC-5 &middot; KL-SHA256 &middot; SD-ECHO &middot; BV-NDA</span>
+      <span>&copy; 2026 Verqalon &middot; Operated from The Netherlands (EU) &middot; GC-5 &middot; GC-5H &middot; KL-SHA256 &middot; SD-ECHO &middot; SD-CNC &middot; BV-NDA</span>
       <span>
         <a href="https://verqalon.com">verqalon.com</a> &middot;
         <a href="https://doi.org/10.5281/zenodo.25309148">Zenodo DOI</a> &middot;
