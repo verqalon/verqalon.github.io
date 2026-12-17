@@ -42,15 +42,16 @@
         <a class="btn btn-outline" href="https://verqalon.com/benchmarks">Web Crypto Verifier</a>
       </div>
       <div class="card">
-        <h2>Official Python SDK &amp; CLI (v1.2.0)</h2>
-        <p>Zero-dependency Python 3.10+ client &amp; CLI covering <code>GC-5</code>, batch molecular screening (up to 25 SMILES), <code>GC-5H</code> pre-hardware falsification, OpenAPI 3.1 discovery, and offline <code>KL-SHA256</code> verification.</p>
+        <h2>Official Python SDK &amp; CLI (v1.4.0)</h2>
+        <p>Zero-dependency Python 3.10+ client &amp; CLI covering <code>GC-5</code>, batch molecular screening (25 SMILES), A/B regioisomer comparator, <code>GC-5H</code> pre-hardware + 6-alloy Pareto trade studies, OpenAPI 3.1, and offline <code>KL-SHA256</code> verification.</p>
         <a class="btn" href="https://github.com/verqalon/verqalon-python">GitHub SDK</a>
-        <a class="btn btn-outline" href="https://github.com/verqalon/verqalon-python/tree/v1.2.0">Tag v1.2.0</a>
+        <a class="btn btn-outline" href="https://github.com/verqalon/verqalon-python/tree/v1.4.0">Tag v1.4.0</a>
       </div>
       <div class="card">
-        <h2>15 DOI Benchmarks &amp; Whitepaper</h2>
-        <p>Permanent Zenodo DOI technical whitepaper (v1.1.0, CC-BY-4.0), Apache Parquet splits, and 12 deterministic RDKit + MMFF94s + SciPy Radau controls (94.14% pre-wet-lab kill rate).</p>
+        <h2>20 Benchmarks &amp; Whitepapers</h2>
+        <p>Permanent Zenodo DOI molecular whitepaper (v1.1.0, CC-BY-4.0), Pre-Hardware GC-5H whitepaper PDF (v1.0), Apache Parquet splits, and 16 deterministic RDKit + SciPy Radau controls (94.16% kill rate).</p>
         <a class="btn" href="https://doi.org/10.5281/zenodo.25309148">Zenodo DOI</a>
+        <a class="btn btn-outline" href="https://verqalon.com/brand/Verqalon_GC5H_PreHardware_Whitepaper_v1.0.pdf">GC-5H PDF</a>
         <a class="btn btn-outline" href="https://huggingface.co/datasets/Verqalon/gc5-falsification-benchmarks">HF Dataset</a>
         <a class="btn btn-outline" href="https://github.com/verqalon/gc5-falsification-benchmarks">GitHub Repo</a>
       </div>
@@ -65,9 +66,10 @@ python gc5-falsification-benchmarks/verify_benchmarks.py
 python gc5-falsification-benchmarks/scripts/reproduce_gc5_controls.py
 python gc5-falsification-benchmarks/scripts/reproduce_gc5h_hardware.py
 
-# 2. Official Verqalon Python SDK &amp; CLI (v1.2.0 — GC-5 + GC-5H + Batch API)
-pip install "git+https://github.com/verqalon/verqalon-python.git@v1.2.0"
+# 2. Official Verqalon Python SDK &amp; CLI (v1.4.0 — GC-5 + A/B Diff + GC-5H + 6-Alloy Trade Study)
+pip install "git+https://github.com/verqalon/verqalon-python.git@v1.4.0"
 verqalon status
+verqalon trade-study --demo-preset hw_cryo_invar_survivor
 verqalon falsify-hardware --name VQ-HW-CRYO-01 --material invar_36 --substrate fused_silica --dt 296</pre>
     </div>
 
@@ -83,6 +85,7 @@ verqalon falsify-hardware --name VQ-HW-CRYO-01 --material invar_36 --substrate f
         <a href="https://verqalon.com/terms">Terms</a> &middot;
         <a href="https://verqalon.com/privacy">Privacy</a> &middot;
         <a href="https://verqalon.com/security">Security</a> &middot;
+        <a href="https://verqalon.com/compliance">Compliance</a> &middot;
         <a href="https://verqalon.com/llms.txt">llms.txt</a>
       </span>
     </footer>
