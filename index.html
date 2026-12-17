@@ -31,7 +31,7 @@
     <h1>Pre-Synthesis &amp; Pre-Hardware Computational Falsification (GC-5 &amp; GC-5H)</h1>
     <p class="lead">
       Eliminate 90&ndash;98% of dead-end therapeutic molecules and physical CAD tolerances before wet-lab synthesis or 5-axis CNC fabrication.
-      Empirically calibrated across 15 peer-reviewed DOI cohorts (512 controls, 482 pre-synthesis rejections, 94.14% rejection rate).
+      Empirically calibrated across 20 peer-reviewed molecular DOI &amp; aerospace/cryogenic standards cohorts (702 physical controls, 661 upstream rejections, 94.16% rejection rate).
     </p>
 
     <div class="grid">
@@ -42,10 +42,10 @@
         <a class="btn btn-outline" href="https://verqalon.com/benchmarks">Web Crypto Verifier</a>
       </div>
       <div class="card">
-        <h2>Official Python SDK &amp; CLI (v1.1.0)</h2>
-        <p>Zero-dependency Python 3.10+ client &amp; CLI covering <code>GC-5</code>, batch molecular screening (up to 25 SMILES), <code>GC-5H</code> pre-hardware falsification, and offline <code>KL-SHA256</code> verification.</p>
+        <h2>Official Python SDK &amp; CLI (v1.2.0)</h2>
+        <p>Zero-dependency Python 3.10+ client &amp; CLI covering <code>GC-5</code>, batch molecular screening (up to 25 SMILES), <code>GC-5H</code> pre-hardware falsification, OpenAPI 3.1 discovery, and offline <code>KL-SHA256</code> verification.</p>
         <a class="btn" href="https://github.com/verqalon/verqalon-python">GitHub SDK</a>
-        <a class="btn btn-outline" href="https://github.com/verqalon/verqalon-python/tree/v1.1.0">Tag v1.1.0</a>
+        <a class="btn btn-outline" href="https://github.com/verqalon/verqalon-python/tree/v1.2.0">Tag v1.2.0</a>
       </div>
       <div class="card">
         <h2>15 DOI Benchmarks &amp; Whitepaper</h2>
@@ -58,13 +58,16 @@
 
     <div class="card">
       <h2>Reproducible Offline Verification &amp; Python SDK</h2>
-      <pre>pip install rdkit scipy numpy
+      <pre># 1. Reproduce 12/12 Molecular GC-5 &amp; 4/4 Pre-Hardware GC-5H controls (702 total calibrated controls)
+pip install rdkit scipy numpy
 git clone https://github.com/verqalon/gc5-falsification-benchmarks.git
+python gc5-falsification-benchmarks/verify_benchmarks.py
 python gc5-falsification-benchmarks/scripts/reproduce_gc5_controls.py
+python gc5-falsification-benchmarks/scripts/reproduce_gc5h_hardware.py
 
-# Official Verqalon Python SDK &amp; CLI (v1.1.0 — GC-5 + GC-5H + Batch API)
-pip install "git+https://github.com/verqalon/verqalon-python.git@v1.1.0"
-verqalon health
+# 2. Official Verqalon Python SDK &amp; CLI (v1.2.0 — GC-5 + GC-5H + Batch API)
+pip install "git+https://github.com/verqalon/verqalon-python.git@v1.2.0"
+verqalon status
 verqalon falsify-hardware --name VQ-HW-CRYO-01 --material invar_36 --substrate fused_silica --dt 296</pre>
     </div>
 
